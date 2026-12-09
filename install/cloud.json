@@ -4,14 +4,14 @@
   "backend": "https://script.google.com/macros/s/AKfycbwrH8kaog1RgMDNWIANXL1_kdue7TLO6MVXZD8YBqG0mjyqG5UstcgyBpHv0xUrpqq-/exec",
   "login": "https://script.google.com/macros/s/AKfycbwrH8kaog1RgMDNWIANXL1_kdue7TLO6MVXZD8YBqG0mjyqG5UstcgyBpHv0xUrpqq-/exec",
   "google_client_id": "596892313764-4q4blifv20qk97bc7t8jg9cbknhkj6k5.apps.googleusercontent.com",
-  "android_download": "https://github.com/wishmasterya-svg/wishmasterya-svg.github.io/releases/download/v0.1.116/MITCH-CRM.apk",
-  "windows_sha256": "c8029d2aa4d6242f8a5e87f8b435291b20ffc3f5e8e3473a00cfe72e74a91716",
-  "windows_bytes": 177671776,
-  "android_sha256": "9abaa5239e37e52570ccc3186b9a97dba1a5e1ab51e749be560c12b7667987d9",
+  "android_download": "https://github.com/wishmasterya-svg/wishmasterya-svg.github.io/releases/download/v0.1.117/MITCH-CRM.apk",
+  "windows_sha256": "7c3bd69ae72353fa05e71f0be2a7d584880881c03f88fa85ac79c24ec99accd2",
+  "windows_bytes": 177671711,
+  "android_sha256": "1532097699045ba77c4f9172bef83f0382cc172f6ca293f37874b88f0802919b",
   "android_bytes": 1995811,
-  "windows_download": "https://github.com/wishmasterya-svg/wishmasterya-svg.github.io/releases/download/v0.1.116/MITCH-CRM-Windows-Setup.exe",
-  "version": "0.1.116",
-  "release_version": "0.1.116",
-  "android_version": "0.1.116",
-  "windows_version": "0.1.116"
+  "windows_download": "https://github.com/wishmasterya-svg/wishmasterya-svg.github.io/releases/download/v0.1.117/MITCH-CRM-Windows-Setup.exe",
+  "version": "0.1.117",
+  "release_version": "0.1.117",
+  "android_version": "0.1.117",
+  "windows_version": "0.1.117"
 }
